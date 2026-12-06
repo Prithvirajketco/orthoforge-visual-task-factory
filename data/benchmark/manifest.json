@@ -1,0 +1,19 @@
+{
+  "total_tasks": 60,
+  "stats": {
+    "attempted": 60,
+    "accepted": 60,
+    "rejected_by_gates": 0
+  },
+  "families": [
+    "tolerance_fit",
+    "ortho_projection",
+    "cross_view_holes",
+    "wall_clearance"
+  ],
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "total_records": 72,
+  "by_model_condition": {
+    "gemini-3.5-flash-lite (multimodal)": {
+      "count": 24,
+      "correct": 20,
+      "accuracy": 0.8333
+    },
+    "gemini-3.1-flash-lite (multimodal)": {
+      "count": 24,
+      "correct": 21,
+      "accuracy": 0.875
+    },
+    "gemini-3.5-flash-lite (blind_text_only)": {
+      "count": 24,
+      "correct": 7,
+      "accuracy": 0.2917
+    }
+  },
+  "by_family": {
+    "gemini-3.5-flash-lite::cross_view_holes": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "gemini-3.5-flash-lite::ortho_projection": {
+      "count": 6,
+      "correct": 2,
+      "accuracy": 0.3333
+    },
+    "gemini-3.5-flash-lite::tolerance_fit": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "gemini-3.5-flash-lite::wall_clearance": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "gemini-3.1-flash-lite::cross_view_holes": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "gemini-3.1-flash-lite::ortho_projection": {
+      "count": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "gemini-3.1-flash-lite::tolerance_fit": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "gemini-3.1-flash-lite::wall_clearance": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    }
+  },
+  "by_difficulty": {
+    "gemini-3.5-flash-lite::easy": {
+      "count": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    "gemini-3.5-flash-lite::hard": {
+      "count": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "gemini-3.5-flash-lite::medium": {
+      "count": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "gemini-3.1-flash-lite::easy": {
+      "count": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "gemini-3.1-flash-lite::hard": {
+      "count": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    "gemini-3.1-flash-lite::medium": {
+      "count": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    }
+  },
+  "error_categories": {
+    "spatial_projection_error": 7
+  }
+}
